@@ -1,0 +1,4 @@
+# Ignore runtime override file and local system files
+admin_overrides.json
+.DS_Store
+Thumbs.db
